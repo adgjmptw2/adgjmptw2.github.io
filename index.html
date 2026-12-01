@@ -21,8 +21,8 @@
   <h1 class="name">김정현</h1>
   <p class="role">풀스택 개발자 <span>· TypeScript · React · Node.js</span></p>
   <div class="lead">
-    <p>디스코드 봇으로 만들다가 웹사이트로 바꿔 2026년 7월에 공개한 게임 전적 사이트 <b>ERCraft</b>를 혼자 운영합니다. 커뮤니티에서 입소문을 타 하루 평균 1,466명이 쓰고 있습니다.</p>
-    <p>2020년부터 마인크래프트 서버 외주를 해 왔습니다. 2026년 3월부터는 독학으로 본격적으로 개발해 웹 서비스, 오픈소스 라이브러리, 안드로이드 앱을 만들었습니다.</p>
+    <p>디스코드 봇으로 만들다가 웹사이트로 바꿔 2026년 7월에 공개한 게임 전적 사이트 <b>ERCraft</b>를 혼자 운영합니다. 커뮤니티에서 입소문을 타 하루 평균 1,268명이 쓰고 있습니다.</p>
+    <p>2020년부터 마인크래프트 서버 외주를 해 왔습니다. 2026년 3월부터는 독학으로 본격적으로 개발해 웹 서비스, 오픈소스 라이브러리, 안드로이드 앱, Windows 프로그램을 만들었습니다.</p>
   </div>
 
   <section class="made">
@@ -32,6 +32,11 @@
         <div class="thumb"><img src="img/card-ercraft.jpg" alt="ERCraft" style="object-position:center"></div>
         <b>ERCraft</b>
         <span>게임 전적·분석 사이트. 2026년 7월부터 운영 중</span>
+      </div>
+      <div class="card">
+        <div class="thumb"><img src="img/card-lagwatch.jpg" alt="렉 감시" style="object-position:top left"></div>
+        <b>렉 감시</b>
+        <span>게임 끊김 원인을 찾는 Windows 프로그램. GitHub 공개</span>
       </div>
       <div class="card">
         <div class="thumb code"><span><i>$ npm install</i></span><span><em>eternal-return-api</em></span><span><i>$ pip install</i></span><span><em>eternal-return-api</em></span></div>
@@ -49,11 +54,6 @@
         <span>카드 게임과 AI 플레이 테스트 도구</span>
       </div>
       <div class="card">
-        <div class="thumb"><img src="img/card-kakao.jpg" alt="카톡 AI 원격 비서" style="object-position:top center"></div>
-        <b>카톡 AI 원격 비서</b>
-        <span>카톡으로 집 PC의 AI에 일 시키기</span>
-      </div>
-      <div class="card">
         <div class="thumb"><img src="img/mv-island.jpg" alt="팬 뮤직비디오" style="object-position:center"></div>
         <b>팬 뮤직비디오</b>
         <span>React 코드로 만든 3분 32초 영상. YouTube 공개</span>
@@ -69,9 +69,9 @@
 <dt>안드로이드</dt><dd>Kotlin, Jetpack Compose, Room, Hilt</dd>
 <dt>배포·운영</dt><dd>Cloudflare Pages·Tunnel·Workers·D1, GitHub Actions(CI), Git 훅, Windows 서버</dd>
 <dt>AI</dt><dd>LLM API, Tool Calling, RAG(SQLite FTS5), MCP, LightGBM</dd>
-<dt>그 밖에</dt><dd>C#(Windows 도구, 게임 모드), Skript, Java(간단한 플러그인), Lua, Remotion, Three.js</dd>
+<dt>그 밖에</dt><dd>C#(Windows 프로그램, ETW, 게임 모드), Skript, Java(간단한 플러그인), Lua, Remotion, Three.js</dd>
     </dl>
-    <p class="aside">코드 작성에는 Claude Code와 Codex를 쓰고, 무엇을 만들지 정하는 것부터 원인을 찾고 테스트해서 배포하는 것, 문의에 답하는 것까지는 제가 합니다.</p>
+    <p class="aside">개발에는 Claude Code와 Codex를 쓰고, 무엇을 만들지 정하는 것부터 바뀐 코드 검토, 원인 찾기, 테스트와 배포, 문의 응대까지 제가 맡습니다.</p>
   </section>
 </header>
 <section class="proj" id="ercraft">
@@ -84,7 +84,7 @@
     <div><dt>기간</dt><dd>2026년 7월 공개 – 현재</dd></div>
     <div><dt>역할</dt><dd>개인 프로젝트 · 기획, 개발, 운영</dd></div>
     <div class="wide"><dt>기술</dt><dd>React 19, TypeScript, Vite, TanStack Query, Tailwind CSS · Node.js(Fastify), Prisma, MySQL 8 · Python · Cloudflare Pages·Tunnel</dd></div>
-    <div><dt>규모</dt><dd>하루 평균 사용자 1,466명</dd></div>
+    <div><dt>규모</dt><dd>하루 평균 사용자 1,268명</dd></div>
     <div><dt>링크</dt><dd><a href="https://ercraft.net">ercraft.net</a></dd></div>
   </dl>
   <div class="intro">
@@ -108,13 +108,13 @@
 <li><b>전적 검색</b><span>닉네임으로 시즌 전적과 최근 경기를 봅니다. 공식 API에 요청 한도가 있어서, 자동 수집보다 사용자 검색을 먼저 처리합니다.</span></li>
 <li><b>플레이 분석</b><span>생존, 전투 기여 같은 여섯 항목을 실력이 비슷한 사용자와 비교해 6축 그래프로 보여 줍니다. 커뮤니티에 그 모양을 올리며 웃던 분들이 많았던 게 기억에 남습니다.</span></li>
 <li><b>AI 분석과 챗봇</b><span>LLM이 전적을 읽고 코칭 글을 씁니다. 챗봇은 전적을 조회하거나, 공식 게임 데이터와 패치노트를 SQLite 전문 검색(FTS5)으로 찾아 답합니다.</span></li>
-<li><b>조합 가이드, 순위표</b><span>성적이 좋은 3인 조합과 캐릭터를 경기 기록으로 집계해 보여 줍니다.</span></li>
+<li><b>통계, 조합 가이드, 순위표</b><span>캐릭터마다 어떤 아이템과 특성을 골랐을 때 랭크 점수를 더 얻었는지 최근 7일 경기로 매일 아침 집계합니다. 성적이 좋은 3인 조합과 캐릭터 순위도 경기 기록으로 집계해 보여 줍니다.</span></li>
 <li><b>점수 예측</b><span>LightGBM으로 시즌이 끝날 때의 랭크 점수(상위권 기준 1만 점 안팎)를 예측합니다. 학습에 쓰지 않은 344명의 실제 점수와 비교했을 때 평균 오차는 573점, 예측 범위(P10~P90) 적중률은 81%였습니다.</span></li>
   </ul>
 </section>
 <section class="proj flow" id="cases">
   <h3>문제를 찾아 고친 일</h3>
-  <p class="hint">ERCraft를 운영하며 겪은 일 가운데 세 가지입니다.</p>
+  <p class="hint">ERCraft를 운영하며 겪은 일 가운데 네 가지입니다.</p>
 <article class="case">
   <h4>"팀원 기록이 없다"는 문의에서 저장이 덜 된 경기를 찾아 고쳤습니다</h4>
   <p class="when">2026년 10월 · 사용자 문의 대응 · TypeScript, Prisma, MySQL</p>
@@ -132,6 +132,16 @@
   <p>남의 전적이 나오면 안 되니 이 확인은 뺄 수 없었습니다. 대신 공식 API의 다음 페이지 커서가 경기 번호라는 걸 알아내서, 저장된 최신 경기 자리부터 읽고 못 찾으면 첫 페이지부터 다시 읽게 바꿨습니다. 같은 플레이어로 다시 재니 1.75초가 나왔습니다.</p>
 </article>
 <article class="case">
+  <h4>최근 20경기 요약 카드를 만들고, 늦게 뜨던 문제를 고쳤습니다</h4>
+  <p class="when">2026년 11월 · React, TypeScript, TanStack Query, Tailwind CSS</p>
+  <dl>
+    <dt>만든 것</dt><dd>전적 화면 위쪽에 최근 20판을 칸으로 보여 주는 카드입니다. 칸마다 등수와 랭크 점수를 적고, 더보기를 누르면 누적 점수 차트와 등수별·캐릭터별 표가 열립니다. 모바일에서는 칸을 2줄로 둡니다. 이미지로 저장할 때는 누구인지 알 수 없게 닉네임과 등급을 뺍니다.</dd>
+    <dt>문제</dt><dd>배포한 뒤 재 보니 전적이 뜬 다음 카드가 0.7~6초 늦게 떴습니다. 전체 경기 탭이 같은 화면에서 랭크 경기 목록을 따로 두 번 더 요청하고 있었습니다.</dd>
+    <dt>한 일</dt><dd>이미 받은 첫 페이지가 전부 랭크 경기면 그 데이터로 바로 그리고, 섞여 있을 때만 랭크 경기를 한 번 따로 읽게 바꿨습니다.</dd>
+    <dt>결과</dt><dd>카드가 목록과 함께 뜨고, 첫 화면 요청이 2개 줄었습니다.</dd>
+  </dl>
+</article>
+<article class="case">
   <h4>AI가 쓴 분석 문장의 숫자를 원본 데이터와 대조합니다</h4>
   <p class="when">2026년 9월 · TypeScript, LLM API</p>
   <p>서비스에 붙이기 전에 테스트해 보니 LLM이 12.2 패치와 12.2b 패치를 섞어 말했고, 결과를 하나만 쓰라고 시킨 뒤에도 수치가 바뀐 방향을 거꾸로 썼습니다. 그래서 글 속 숫자를 원본 데이터와 대조하는 검사를 넣었습니다.</p>
@@ -143,8 +153,9 @@
   <h3>운영하면서 한 일</h3>
   <ul class="points">
 <li><b>삭제 요청 대응</b><span>"내 전적을 지워 달라"는 요청을 받고, 다음 날 검색·프로필·API·AI 분석에서 그 계정이 보이지 않게 하는 기능을 배포했습니다.</span></li>
+<li><b>닉네임을 바꾼 계정</b><span>닉네임을 바꾸면 예전 기록이 새 닉네임에 이어지지 않는다는 문의를 받았습니다. 같은 경기를 같은 캐릭터·순위·처치 수로 가진 경기가 5개 이상이고 공식 시즌 통계의 판수와도 맞을 때만 같은 사람으로 보고, 예전 경기 기록을 이어 보여 줍니다. 경기 기록은 옮기지 않고 계정 연결 기록만 따로 남겨, 되돌릴 수 있게 했습니다. 10분마다 새로 바뀐 닉네임을 찾아 잇고, 지난 기록은 2,107쌍을 이었습니다.</span></li>
 <li><b>게임사에 문의</b><span>경기 데이터 파일을 분석에 써도 되는지 게임 개발사에 문의해 허락을 받았습니다. 조건에 맞춰 원본 파일은 분석 뒤 지우고, 비공식 사이트라는 표시를 두었습니다.</span></li>
-<li><b>DB 관리</b><span>로컬 PC로 돌리다 보니 DB와 작업 폴더가 한 디스크에 있습니다. 그대로 두면 4주쯤 뒤 꽉 찰 상황이라 압축했습니다. 가장 큰 테이블이 38.95GB에서 16.3GB가 됐고, 그동안 서비스는 내리지 않았습니다.</span></li>
+<li><b>DB 관리</b><span>1분마다 돌던 쿼리가 22만 행 넘는 테이블을 처음부터 끝까지 읽고 있어서 인덱스를 추가했습니다. 또 로컬 PC로 돌리다 보니 DB와 작업 폴더가 한 디스크에 있어, 그대로 두면 4주쯤 뒤 꽉 찰 상황이었습니다. 가장 큰 테이블을 InnoDB 온라인 압축(ROW_FORMAT=COMPRESSED, LOCK=NONE)으로 38.95GB에서 16.3GB로 줄였고, 그동안 서비스는 내리지 않았습니다. 압축 전후 표본 2,000행의 해시를 비교해 내용이 같은지 확인했습니다.</span></li>
 <li><b>게임 업데이트 알림</b><span>게임 데이터가 바뀌면 디스코드로 알림이 오게 했습니다. 알림을 보고 사이트 데이터를 언제 다시 만들지 정합니다.</span></li>
   </ul>
 </section>
@@ -209,8 +220,40 @@ function stayScore(p: UserGame): [number, number] {
 </section>
 <section class="proj flow" id="how">
   <h3>AI 도구를 쓰면서</h3>
-  <p>라이브러리를 만들 때 코드를 쓴 모델 말고 다른 모델에게 검토를 시켰다가, API 키가 다른 서버로 갈 수 있는 문제를 찾아 고친 적이 있습니다.</p>
+  <p>이 라이브러리를 만들 때 코드를 쓴 모델 말고 다른 모델에게 검토를 시켰다가, 요청 경로가 / 하나로 시작하지 않으면 다른 주소에 붙어 API 키가 그 서버로 갈 수 있는 문제를 찾았습니다. 경로 모양과, 합친 주소가 공식 API 서버를 벗어나지 않는지를 먼저 검사하게 고쳤습니다.</p>
   <p>중요한 변경은 여러 모델이 서로 검토하게 합니다. 지적이 나오면 제가 먼저 보고, 모델들에게 한 번 더 물어보고, 테스트 서버에서 확인한 뒤 라이브 서버에 올립니다. 시키지 않은 코드까지 바뀌는 일도 잦아서, 변경 내역은 요청한 범위 밖부터 봅니다.</p>
+</section>
+<section class="proj" id="lagwatch">
+  <div class="proj-head">
+    <span class="kind">Windows 프로그램 · 오픈소스</span>
+    <h2>렉 감시 (LagWatch)</h2>
+    <p class="sub">게임이 끊길 때 원인을 찾아 주는 Windows 트레이 프로그램</p>
+  </div>
+  <dl class="meta">
+    <div><dt>기간</dt><dd>2026년 11월 – 현재</dd></div>
+    <div><dt>공개</dt><dd>GitHub · MIT 라이선스 · 한국어, 영어</dd></div>
+    <div class="wide"><dt>기술</dt><dd>C#(.NET Framework 4.8), Win32 API, ETW(Windows 이벤트 추적), DirectWrite, OBS WebSocket</dd></div>
+    <div class="wide"><dt>링크</dt><dd><a href="https://github.com/adgjmptw2/lagwatch">github.com/adgjmptw2/lagwatch</a> · 실행 파일(exe)을 릴리스로 올려 둠</dd></div>
+  </dl>
+  <div class="intro">
+    <p>ERCraft 서버는 제가 게임하는 PC에서 같이 돌아갑니다. 게임이 끊길 때 그게 서버 때문인지, 다른 프로그램 때문인지, 게임 자체 문제인지 알 수가 없어서 만들었습니다.</p>
+    <p>게임 화면이 한 장씩 나올 때마다 걸린 시간을 Windows 이벤트 추적(ETW)으로 잽니다. 끊긴 프레임이 나오면 그동안 게임에서 가장 바쁜 스레드 두 개가 돌고 있었는지, CPU 차례를 기다렸는지(그때 CPU를 쓴 프로그램은 무엇인지), 메모리를 디스크에서 읽느라 기다렸는지로 원인을 나눕니다. 원인 옆에는 그 프로그램 종료나 CPU 코어 제한 버튼을 둡니다.</p>
+    <p>제 PC에서 이터널 리턴 두 판을 기록해 보니, 가장 길게 끊긴 두 번(0.9초, 1.2초)은 판이 끝나고 로비로 넘어가며 게임이 자원을 정리하는 시간이었습니다. 나머지는 대부분 남은 램이 0.3~1.3GB까지 떨어진 구간과 판이 시작될 때 몰려 있었고, 램을 가장 많이 쓴 건 게임(8~9GB)과 ERCraft의 DB(7GB)였습니다.</p>
+  </div>
+
+  <div class="shots three lw">
+    <figure><img src="img/lw-now.jpg" alt="지금 탭"><figcaption><b>지금</b> · CPU, 가상메모리, 램을 누가 얼마나 쓰는지</figcaption></figure>
+    <figure><img src="img/lw-match.jpg" alt="게임 탭의 한 판 기록"><figcaption><b>게임</b> · 한 판의 끊김과 원인, 바로 누를 수 있는 조치</figcaption></figure>
+    <figure><img src="img/lw-stream.jpg" alt="방송 탭"><figcaption><b>방송</b> · OBS 방송이 끊긴 원인 (예시 자료)</figcaption></figure>
+  </div>
+
+  <h3>만들면서 신경 쓴 것</h3>
+  <ul class="points">
+    <li><b>게임은 건드리지 않음</b><span>게임과 안티치트 프로세스는 열지 않습니다. 게임 우선순위는 Windows 설정(IFEO)에 등록하고, 다른 프로그램에 건 코어 제한과 우선순위 낮춤은 게임이 끝나면 되돌립니다.</span></li>
+    <li><b>적은 부하</b><span>렉을 찾는 프로그램이 렉을 만들면 안 돼서, WinForms와 Direct2D를 걷어 내고 Win32 창에 화면을 직접 그리게 바꿨습니다. 창을 열었을 때 CPU가 3.7%에서 0.6%로 줄었고, 트레이에 있을 때는 0.05~0.16%입니다(코어 하나 기준). 창을 1,000번 열고 닫아도 메모리가 계속 늘지 않았습니다.</span></li>
+    <li><b>방송 탭</b><span>OBS 방송이 끊긴 원인도 봅니다. 업로드 부족, GPU 과부하, CPU 인코더 과부하, 다른 프로그램의 CPU 사용을 일부러 만들어 네 가지 모두 세 번씩 맞게 잡는 것을 확인했습니다.</span></li>
+    <li><b>테스트</b><span>끊김 판정과 제한 되돌리기 같은 단위 테스트, 보이지 않는 데스크톱에 실제 창을 띄워 눌러 보는 UI 테스트를 버전마다 돌렸습니다.</span></li>
+  </ul>
 </section>
 <section class="proj" id="diet">
   <div class="proj-head">
@@ -236,9 +279,9 @@ function stayScore(p: UserGame): [number, number] {
 
   <h3>만들면서 신경 쓴 것</h3>
   <ul class="points">
-    <li><b>로그인은 선택</b><span>처음에는 기록을 기기에만 저장하고 서버로 아무것도 보내지 않습니다. Google로 로그인하면 여러 기기에서 이어 쓰고, 두 기기에서 같은 기록을 고치면 더 최근에 고친 쪽을 남깁니다.</span></li>
-    <li><b>업데이트</b><span>새 버전을 낼 때마다, 이전 버전에서 쓴 기록이 그대로 넘어오는지 확인하고 전달했습니다.</span></li>
-    <li><b>서버와 데이터</b><span>상시 켜 두는 서버 없이 Cloudflare 무료 범위 안에서 돌아갑니다. 식약처가 공개한 식품 33만 개를 앱에 넣어, 음식 검색은 인터넷 없이도 됩니다.</span></li>
+    <li><b>로그인은 선택</b><span>처음에는 기록을 기기에만 저장하고 서버로 아무것도 보내지 않습니다. Google로 로그인하면 여러 기기에서 이어 쓰고, 두 기기에서 같은 기록을 고치면 더 최근에 고친 쪽을 남깁니다(<i class="nw">Last-Write-Wins</i>).</span></li>
+    <li><b>업데이트</b><span>새 버전을 낼 때마다 Room DB 마이그레이션으로 이전 버전에서 쓴 기록이 그대로 넘어오는지 확인하고 전달했습니다.</span></li>
+    <li><b>서버와 데이터</b><span>상시 켜 두는 서버 없이 Cloudflare 무료 범위 안에서 돌아갑니다. 식약처가 공개한 식품 33만 개를 SQLite 파일로 앱에 넣어, 음식 검색은 인터넷 없이도 됩니다.</span></li>
   </ul>
 </section>
 <section class="proj" id="mc">
@@ -276,7 +319,7 @@ function stayScore(p: UserGame): [number, number] {
   <div class="two">
     <div class="intro">
       <p>카드를 모아 덱을 만들고, 적과 번갈아 카드를 내며 다음 단계로 올라가는 게임입니다. ERCraft에서 게임 상대를 기다리는 동안 하라고 만들었습니다.</p>
-      <p>난이도를 고칠 때마다 제가 여러 판을 해 볼 수는 없어서, AI 모델이 실제 게임을 한 판 끝까지 하게 했습니다. 차례마다 게임 상황을 넘기면 모델이 낼 카드와 공격할 대상을 고릅니다. 규칙에 어긋난 행동은 막고 횟수만 셉니다. 모델 3개로 하루에 21차례 돌린 적도 있습니다.</p>
+      <p>난이도를 고칠 때마다 제가 여러 판을 해 볼 수는 없어서, AI 모델이 실제 게임을 한 판 끝까지 하게 했습니다. 턴마다 게임 상황을 넘기면 모델이 낼 카드와 공격할 대상을 고릅니다. 규칙에 어긋난 행동은 막고 횟수만 셉니다. 모델 3개로 하루에 21차례 돌린 적도 있습니다.</p>
       <p>AI 점수만 보고 난이도를 낮췄다가, 직접 해 보니 너무 쉬워서 일부를 되돌렸습니다.</p>
     </div>
     <figure><img src="img/lumia-combat.jpg" alt="루미아 덱 전투 화면"><figcaption>전투 화면. 그림은 게임 개발사가 팬 창작용으로 공개한 자료를 썼습니다.</figcaption></figure>
@@ -291,14 +334,14 @@ function stayScore(p: UserGame): [number, number] {
     </li>
     <li>
       <div class="t"><b>게임 리썰 컴퍼니 모드 14개</b><span>C# · 2026년 3–6월 · <a href="https://thunderstore.io/c/lethal-company/p/MINE9289/">Thunderstore</a></span></div>
-      <p>한국어 번역 패치, 기존 모드를 고친 버전, 새로 만든 모드를 올렸고 모두 합쳐 10만 회 넘게 내려받았습니다.</p>
+      <p>한국어 번역 패치, 기존 모드를 고친 버전, 새로 만든 모드를 올렸고 모두 합쳐 10만 회 넘게 다운로드됐습니다.</p>
     </li>
     <li>
       <div class="t"><b>게임 좀보이드 서버 애드온</b><span>Lua · 2026년 10월 · <a href="https://github.com/adgjmptw2/sanboid-auto-story">GitHub</a></span></div>
-      <p>서버 관리자가 손으로 넘기던 스토리 진행을 자동으로 돌게 했습니다. Steam 창작마당에서 900여 명이 구독하고 있습니다.</p>
+      <p>서버에서 손으로 넘기던 스토리 진행을 자동으로 돌게 했습니다. Steam 창작마당에서 1,100여 명이 구독합니다.</p>
     </li>
     <li>
-      <div class="t"><b>디스코드 봇</b><span>TypeScript · 2026년 4–6월 · <a href="https://github.com/adgjmptw2/MINE-Discord-Bot">GitHub</a> 스타 60개</span></div>
+      <div class="t"><b>디스코드 봇</b><span>TypeScript · 2026년 4–6월 · <a href="https://github.com/adgjmptw2/MINE-Discord-Bot">GitHub</a> 스타 62개</span></div>
       <p>음악 재생, 서버 코인, 모의투자 기능이 있는 개인 서버용 봇입니다.</p>
     </li>
   </ul>
@@ -322,7 +365,7 @@ function stayScore(p: UserGame): [number, number] {
     <a href="https://github.com/adgjmptw2">github.com/adgjmptw2</a>
     <a href="https://ercraft.net">ercraft.net</a>
   </div>
-  <p class="note">ERCraft 코드는 비공개입니다. 면접에서는 코드를 직접 열어 설명할 수 있습니다. 하루 평균 사용자 수는 GA4 기준이며, 2026년 10월 20–30일 중 점검일을 뺀 10일의 평균입니다.</p>
+  <p class="note">ERCraft 코드는 비공개입니다. 면접에서는 코드를 직접 열어 설명할 수 있습니다. 하루 평균 사용자 수는 GA4 기준이며, 2026년 11월의 하루 평균입니다.</p>
 </footer>
 </div>
 </body>
