@@ -7,7 +7,7 @@
 }
 :root { --ink:#14161b; --body:#32363e; --muted:#6b717d; --rule:#dfe2e8; --accent:#2552c9; }
 * { box-sizing: border-box; }
-body { margin: 0; background: #fff; color: var(--body); font-family: "Pretendard", "Malgun Gothic", sans-serif; font-size: 12.3px; line-height: 1.56; word-break: keep-all; overflow-wrap: break-word; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; background: #fff; color: var(--body); font-family: "Pretendard", "Malgun Gothic", sans-serif; font-size: 12.3px; line-height: 1.52; word-break: keep-all; overflow-wrap: break-word; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .sheet { max-width: 800px; margin: 0 auto; padding: 40px 24px; }
 b { color: var(--ink); font-weight: 650; }
 h1 { font-size: 30px; line-height: 1.2; font-weight: 800; letter-spacing: -0.03em; color: var(--ink); margin: 0; }

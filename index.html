@@ -325,6 +325,27 @@ function stayScore(p: UserGame): [number, number] {
     <figure><img src="img/lumia-combat.jpg" alt="루미아 덱 전투 화면"><figcaption>전투 화면. 그림은 게임 개발사가 팬 창작용으로 공개한 자료를 썼습니다.</figcaption></figure>
   </div>
 </section>
+<section class="proj flow" id="oss">
+  <h3>오픈소스 기여</h3>
+<p class="hint">외부 오픈소스에 문서를 보완하거나 버그를 고쳐 수정 제안(PR)을 보냈습니다. 코드를 고친 PR에는 테스트를 함께 넣었습니다.</p>  <ul class="works">
+    <li>
+      <div class="t"><b>gputaskman · GPU 작업 관리자</b><span>Python · <a href="https://github.com/shanselman/gputaskman/pull/145">#145</a> 병합(2026.11), <a href="https://github.com/shanselman/gputaskman/pull/162">#162</a> 리뷰 대기(2026.12)</span></div>
+      <p>#145: Windows 10에서 GPU 메모리를 1GiB 썼다가 비우며 이 도구와 NVIDIA 공식 도구(nvidia-smi), Windows 성능 카운터 값이 맞는지 확인하고, 코드 수정 없이 그 기록을 문서에 남겼습니다. #162: GPU마다 범례 길이가 달라 VRAM 줄 끝의 남은 양·공유 메모리 표시 위치가 어긋나던 것을 고정 폭으로 맞췄습니다.</p>
+    </li>
+    <li>
+      <div class="t"><b>Remotion · React로 영상을 만드는 라이브러리</b><span>TypeScript · <a href="https://github.com/remotion-dev/remotion/pull/13781">#13781</a> 리뷰 대기(2026.12)</span></div>
+      <p>단위 테스트 하나가 "AWS Lambda 안에서 실행 중"이라는 환경 변수를 되돌리지 않아, 뒤따르는 테스트가 실행한 PC의 임시 폴더(/tmp)를 정리할 수 있었습니다. 테스트마다 환경 변수를 되돌리고, 폴더를 비울 때 심볼릭 링크(바로가기)를 따라가지 않게 고쳤습니다. 회귀 테스트 2개를 넣어 고치기 전에는 실패하고 고친 뒤에는 통과하는 것을 확인했습니다.</p>
+    </li>
+    <li>
+      <div class="t"><b>fastify-type-provider-zod · ERCraft 서버가 쓰는 라이브러리</b><span>TypeScript · <a href="https://github.com/turkerdev/fastify-type-provider-zod/pull/331">#331</a> 리뷰 대기(2026.11)</span></div>
+      <p>OpenAPI 문서를 자동으로 만들 때 응답의 헤더(headers)나 예시(example) 같은 항목이 빠지던 문제를 고쳤습니다.</p>
+    </li>
+    <li>
+      <div class="t"><b>Roomy · C 드라이브 정리 프로그램</b><span>C# · <a href="https://github.com/krezio/roomy/pull/25">#25</a> 리뷰 대기(2026.12)</span></div>
+      <p>스캔 결과에 "Untouched for 8 months ago"처럼 for와 ago가 겹쳐 나오던 영어 문구를 고쳤습니다. 제 PC에서 실제 스캔 단계를 읽기 전용으로 돌려 바뀐 문구를 확인했습니다.</p>
+    </li>
+  </ul>
+</section>
 <section class="proj flow" id="works">
   <h3>그 밖에 만든 것</h3>
   <ul class="works">
@@ -341,7 +362,7 @@ function stayScore(p: UserGame): [number, number] {
       <p>서버에서 손으로 넘기던 스토리 진행을 자동으로 돌게 했습니다. Steam 창작마당에서 1,100여 명이 구독합니다.</p>
     </li>
     <li>
-      <div class="t"><b>디스코드 봇</b><span>TypeScript · 2026년 4–6월 · <a href="https://github.com/adgjmptw2/MINE-Discord-Bot">GitHub</a> 스타 62개</span></div>
+      <div class="t"><b>디스코드 봇</b><span>TypeScript · 2026년 4–6월 · <a href="https://github.com/adgjmptw2/MINE-Discord-Bot">GitHub</a> 스타 59개</span></div>
       <p>음악 재생, 서버 코인, 모의투자 기능이 있는 개인 서버용 봇입니다.</p>
     </li>
   </ul>
