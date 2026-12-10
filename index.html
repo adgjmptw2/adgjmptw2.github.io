@@ -223,6 +223,66 @@ function stayScore(p: UserGame): [number, number] {
   <p>이 라이브러리를 만들 때 코드를 쓴 모델 말고 다른 모델에게 검토를 시켰다가, 요청 경로가 / 하나로 시작하지 않으면 다른 주소에 붙어 API 키가 그 서버로 갈 수 있는 문제를 찾았습니다. 경로 모양과, 합친 주소가 공식 API 서버를 벗어나지 않는지를 먼저 검사하게 고쳤습니다.</p>
   <p>중요한 변경은 여러 모델이 서로 검토하게 합니다. 지적이 나오면 제가 먼저 보고, 모델들에게 한 번 더 물어보고, 테스트 서버에서 확인한 뒤 라이브 서버에 올립니다. 시키지 않은 코드까지 바뀌는 일도 잦아서, 변경 내역은 요청한 범위 밖부터 봅니다.</p>
 </section>
+<section class="proj" id="bid">
+  <div class="proj-head">
+    <span class="kind">웹앱(휴대폰)</span>
+    <h2>입찰 도우미</h2>
+    <p class="sub">공공 공사 입찰 금액을 계산하고 새 공고를 알려 주는 앱</p>
+  </div>
+  <dl class="meta">
+    <div><dt>기간</dt><dd>2026년 12월 – 현재</dd></div>
+    <div><dt>역할</dt><dd>지인 부탁으로 만든 앱 · 기획, 개발, 배포</dd></div>
+    <div class="wide"><dt>기술</dt><dd>TypeScript · Cloudflare Workers + D1 · 웹 푸시 · 공공데이터포털 API(나라장터, LH, 수자원공사, 방위사업청)</dd></div>
+  </dl>
+  <div class="intro">
+    <p>건설업을 하는 지인 대표님이 "다른 곳은 AI로 넣어서 나만 다 떨어진다"고 해서 만들었습니다. 공공 공사는 하한선 위로 가장 낮게 쓴 업체가 1순위가 되는데, 하한선 기준인 예정가격은 개찰 당일 추첨으로 정해져 미리 맞힐 수 없습니다.</p>
+    <p>만들기 전에 최근 개찰 6,123건을 확인해 보니, 사정률을 100%로 고정해도 직전 10건의 1순위 중앙값을 써도 1순위 확률은 둘 다 2%대였습니다. 확률은 참가 업체 수에서 갈렸습니다. 30곳 이하는 약 10%, 300곳이 넘으면 0.1~0.3%였습니다. 그래서 넣을 수 있는 새 공고를 알림으로 바로 받고, 경쟁 적은 순으로 골라 금액을 계산하게 만들었습니다.</p>
+  </div>
+  <div class="phones three">
+    <figure><img src="img/bid-start.jpg" alt="첫 화면"><figcaption>첫 화면</figcaption></figure>
+    <figure><img src="img/bid-list.jpg" alt="공고 목록"><figcaption>공고 목록</figcaption></figure>
+    <figure><img src="img/bid-calc.jpg" alt="넣을 금액 계산"><figcaption>넣을 금액</figcaption></figure>
+  </div>
+
+  <h3>만들면서 신경 쓴 것</h3>
+  <ul class="points">
+    <li><b>큰 글자와 쉬운 화면</b><span>대표님이 휴대폰으로 바로 보고 누를 수 있게 글자와 버튼을 키웠습니다. 확률도 퍼센트 대신 "1,000번 넣으면 약 10번"처럼 풀어서 보여 주고, 금액 바로 아래에 복사 버튼을 뒀습니다. 금액을 계산할 수 없는 공고는 이유를 크게 띄웁니다.</span></li>
+    <li><b>공식 자료만</b><span>공공데이터포털 API만 씁니다. 자동 투찰이나 크롤링은 하지 않고, 나라장터 로그인이나 인증서도 쓰지 않습니다. 한국수력원자력처럼 API가 없고 크롤링을 막아 둔 곳은 공고 정보와 금액을 직접 넣어 계산합니다.</span></li>
+    <li><b>효과 없는 건 안 넣음</b><span>업체마다 쓰던 사정률을 또 쓰는 경향이 있어, 이를 피해 추천하면 나을지 개찰 893건으로 시험해 봤습니다. 100% 고정보다 오히려 살짝 낮아 넣지 않았습니다.</span></li>
+  </ul>
+</section>
+<section class="proj" id="mine">
+  <div class="proj-head">
+    <span class="kind">Windows 프로그램</span>
+    <h2>mine</h2>
+    <p class="sub">AI 코딩 도구를 여러 계정으로 나눠 쓰는 터미널</p>
+  </div>
+  <dl class="meta">
+    <div><dt>기간</dt><dd>2026년 12월 – 현재</dd></div>
+    <div><dt>공개</dt><dd><a href="https://github.com/adgjmptw2/mine-terminal">github.com/adgjmptw2/mine-terminal</a> · MIT</dd></div>
+    <div class="wide"><dt>기술</dt><dd>Rust(tao, wry) · WebView2 · xterm.js · Windows ConPTY, Job Object</dd></div>
+    <div class="wide"><dt>출처</dt><dd>오픈소스 터미널 Aynx(MIT)의 화면 구성·테마 참고, 일부 코드 사용(라이선스 표기)</dd></div>
+  </dl>
+  <div class="intro">
+    <p>Claude Code와 Codex를 계정 여러 개로 쓰는데, 계정을 바꾸기도 사용량을 보기도 불편했습니다. 작업 흐름도 한눈에 보고 싶어서 만들었습니다.</p>
+    <p>처음에는 대표 계정의 5시간 사용량만 띄웠는데, 5시간은 여유 있어 보여도 주간 한도가 이미 꽉 찬 적이 있어 계정마다 5시간과 주간을 다 띄우게 바꿨습니다. 쓰다 보니 탭이 세 개를 넘으면 오른쪽이 잘려서, 사용량 표시가 먼저 줄고 이어서 탭 폭이 줄어들게 고쳤습니다.</p>
+  </div>
+
+  <div class="mine-shots">
+    <figure class="hero"><img src="img/mine-main.jpg" alt="작업 공간, 나뉜 터미널, 계정별 사용량"><figcaption><b>작업 공간</b> · 탭마다 계정, 칸마다 CPU·메모리, 위아래에 사용량</figcaption></figure>
+    <div class="side">
+      <figure><img src="img/mine-usage.jpg" alt="계정별 사용량"><figcaption><b>사용량</b> · 계정마다 5시간, 주간</figcaption></figure>
+      <figure><img src="img/mine-waiting.jpg" alt="확인 대기 알림"><figcaption><b>확인 대기</b> · 뒤 탭에서 답을 기다릴 때</figcaption></figure>
+    </div>
+  </div>
+  <h3>만들면서 신경 쓴 것</h3>
+  <ul class="points">
+    <li><b>적은 부하</b><span>늘 켜 두는 터미널이라 안 보이는 탭은 측정을 멈추고 커서 깜빡임도 껐습니다. 탭 3개를 열고 30초 뒀을 때 mine 프로세스 CPU 시간은 0ms, 셸을 합친 메모리는 약 170MB였습니다.</span></li>
+    <li><b>탭을 닫아도 남는 핸들</b><span>Windows 10 기본 ConPTY는 탭을 열고 닫을 때마다 핸들이 하나씩 남았습니다. 셸 없이 ConPTY만 20번 열고 닫아도 20개가 남아 mine 문제가 아닌 걸 확인했고, Microsoft가 따로 배포하는 새 ConPTY로 바꿔 누수를 없앴습니다. 10MB 출력도 초당 0.8MB에서 3.8~6.2MB로 빨라졌습니다.</span></li>
+    <li><b>로그인 파일은 안 건드림</b><span>계정끼리 설정·스킬 폴더를 공유할 때도 허용한 폴더만 정션으로 연결하고, 로그인 정보가 든 파일은 읽지도 복사하지도 않습니다. 계정 폴더를 지워도 연결된 원본이 남는지 테스트로 확인합니다.</span></li>
+    <li><b>테스트</b><span>코드를 고칠 때마다 보이지 않는 데스크톱에 실제 창을 띄워 탭 열기, 화면 나누기, AI 도구 상태 표시 등 19가지 동작을 돌립니다. AI 도구는 사용량이 깎이지 않게 같은 화면만 내는 테스트용 프로그램으로 대신합니다.</span></li>
+  </ul>
+</section>
 <section class="proj" id="lagwatch">
   <div class="proj-head">
     <span class="kind">Windows 프로그램 · 오픈소스</span>

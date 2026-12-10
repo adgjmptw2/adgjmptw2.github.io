@@ -92,12 +92,20 @@ figcaption b { font-weight: 650; }
 .shots.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .shots.three figure img { aspect-ratio: 16 / 10; }
 .shots.wide16 figure img { aspect-ratio: 16 / 9; }
+.shots.wide2 figure img { aspect-ratio: 2 / 1; object-position: center; }
+#mine .mine-shots { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 14px; margin-top: 16px; align-items: start; }
+#mine .mine-shots img { width: 100%; object-fit: cover; border: 1px solid var(--rule); border-radius: 8px; }
+#mine .mine-shots .hero img { aspect-ratio: 1100 / 620; object-position: top left; }
+#mine .mine-shots .side { display: grid; gap: 10px; }
+#mine .mine-shots .side img { aspect-ratio: 3 / 1; object-position: center; }
 .shots.three.lw figure img { aspect-ratio: 3 / 2; }
 .shots.three.g3 figure img { aspect-ratio: 16 / 9; object-position: center; }
 .shots.four { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
 .shots.four figure img { aspect-ratio: 16 / 9; object-position: center; }
 .phones { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 18px; }
 .phones figure img { border-radius: 12px; }
+.phones.three { grid-template-columns: repeat(3, minmax(0, 1fr)); padding-inline: 12%; }
+.phones.three figure img { aspect-ratio: 9 / 16; object-fit: cover; object-position: top; }
 
 .points { list-style: none; padding: 0; margin: 0; }
 .nw { font-style: normal; white-space: nowrap; }
@@ -151,7 +159,8 @@ pre.code { font-family: var(--mono); font-size: 12px; line-height: 1.6; backgrou
   .meta { grid-template-columns: 1fr; }
   .shots, .shots.three, .two, .two.even { grid-template-columns: 1fr; }
   .shots.four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .phones { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .phones, .phones.three { grid-template-columns: repeat(2, minmax(0, 1fr)); padding-inline: 0; }
+  #mine .mine-shots { grid-template-columns: 1fr; }
   .points li { grid-template-columns: 1fr; }
   .proj { margin-top: 56px; }
 }
